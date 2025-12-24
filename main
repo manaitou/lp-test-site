@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>テストLPサイト</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+  <h1>ようこそ テストLPサイトへ！</h1>
+  <p>ここに商品やサービス紹介文を書きます。</p>
+</body>
+</html>
